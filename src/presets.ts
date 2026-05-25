@@ -1,0 +1,441 @@
+import { ComparisonResult, PresetItem } from "./types";
+
+export const PRESET_ITEMS: PresetItem[] = [
+  { id: "chips", name: "Papas Fritas (Bolsa de 150g)", category: "Abarrotes", emoji: "🥔" },
+  { id: "bigmac", name: "Hamburguesa Big Mac", category: "Comida Rápida", emoji: "🍔" },
+  { id: "coffee", name: "Taza de Capuchino Estándar", category: "Bebidas", emoji: "☕" },
+  { id: "gasoline", name: "1 Litro de Gasolina", category: "Transporte", emoji: "⛽" },
+  { id: "cinema", name: "Boleto de Cine", category: "Entretenimiento", emoji: "🎬" },
+  { id: "gym", name: "Membresía Mensual de Gimnasio", category: "Fitness", emoji: "🏋️" },
+  { id: "jeans", name: "Pantalón de Mezclilla Levi's 501", category: "Ropa", emoji: "👖" },
+  { id: "rent", name: "Renta Mensual de Depto (1 hab)", category: "Vivienda", emoji: "🏢" }
+];
+
+export const OFFLINE_DATASETS: Record<string, ComparisonResult> = {
+  chips: {
+    itemName: "Papas Fritas (Bolsa de 150g)",
+    description: "Bolsa de papas fritas saladas saborizadas o clásicas de marca comercial reconocida (aprox. 150g). Precios típicos en supermercados metropolitanos.",
+    globalAverageMxn: 43.12,
+    cheapestCountry: "India",
+    mostExpensiveCountry: "Estados Unidos",
+    analysisInsights: "El precio de las papas fritas refleja la combinación de subsidios agrícolas locales y costos de personal en tiendas residenciales. En Suiza y EE. UU. el proteccionismo al campo y los salarios altos mantienen las botanas caras, mientras que en India y China la producción hiperlocal presiona los costes hacia abajo.",
+    countries: [
+      {
+        countryCode: "US",
+        countryName: "Estados Unidos",
+        localCurrency: "USD",
+        currencySymbol: "$",
+        localPrice: 4.80,
+        usdPrice: 4.80,
+        mxnPrice: 84.00,
+        minWageHourlyLocal: 7.25,
+        hoursToEarn: 0.66,
+        contextNote: "La alta presión publicitaria de marcas líderes y la inflación de insumos han inflado los costos de botanas en supermercados."
+      },
+      {
+        countryCode: "CH",
+        countryName: "Suiza",
+        localCurrency: "CHF",
+        currencySymbol: "CHF",
+        localPrice: 3.90,
+        usdPrice: 4.29,
+        mxnPrice: 75.07,
+        minWageHourlyLocal: 23.00,
+        hoursToEarn: 0.17,
+        contextNote: "Aranceles de importación severos protegen a los productores de papa suizos domesticados, inflando los costos de bocadillos procesados."
+      },
+      {
+        countryCode: "AU",
+        countryName: "Australia",
+        localCurrency: "AUD",
+        currencySymbol: "A$",
+        localPrice: 5.50,
+        usdPrice: 3.63,
+        mxnPrice: 63.52,
+        minWageHourlyLocal: 24.10,
+        hoursToEarn: 0.23,
+        contextNote: "Un duopolio de supermercados agresivo en el continente mantiene las botanas en un margen de precio elevado."
+      },
+      {
+        countryCode: "GB",
+        countryName: "Reino Unido",
+        localCurrency: "GBP",
+        currencySymbol: "£",
+        localPrice: 2.40,
+        usdPrice: 3.05,
+        mxnPrice: 53.37,
+        minWageHourlyLocal: 11.44,
+        hoursToEarn: 0.21,
+        contextNote: "Competencia feroz de marcas de supermercado de bajo costo mantiene las papas británicas baratas."
+      },
+      {
+        countryCode: "DE",
+        countryName: "Alemania",
+        localCurrency: "EUR",
+        currencySymbol: "€",
+        localPrice: 2.20,
+        usdPrice: 2.39,
+        mxnPrice: 41.82,
+        minWageHourlyLocal: 12.41,
+        hoursToEarn: 0.18,
+        contextNote: "La alta concertación de tiendas de descuento como Aldi y Lidl limita fuertemente los márgenes en snacks."
+      },
+      {
+        countryCode: "MX",
+        countryName: "México",
+        localCurrency: "MXN",
+        currencySymbol: "$",
+        localPrice: 42.00,
+        usdPrice: 2.47,
+        mxnPrice: 42.00,
+        minWageHourlyLocal: 31.12,
+        hoursToEarn: 1.35,
+        contextNote: "Sujeto a un impuesto especial del 8% de IEPS sobre alimentos con alta densidad calórica (comida chatarra)."
+      },
+      {
+        countryCode: "BR",
+        countryName: "Brasil",
+        localCurrency: "BRL",
+        currencySymbol: "R$",
+        localPrice: 11.50,
+        usdPrice: 2.22,
+        mxnPrice: 38.85,
+        minWageHourlyLocal: 8.52,
+        hoursToEarn: 1.35,
+        contextNote: "Complejidad logística interior y alta carga tributaria sobre los alimentos fritos y procesados."
+      },
+      {
+        countryCode: "CN",
+        countryName: "China",
+        localCurrency: "CNY",
+        currencySymbol: "¥",
+        localPrice: 11.80,
+        usdPrice: 1.63,
+        mxnPrice: 28.52,
+        minWageHourlyLocal: 24.00,
+        hoursToEarn: 0.49,
+        contextNote: "Suministro masivo local del tubérculo e inmenso volumen de producción comercial reducen los precios base."
+      },
+      {
+        countryCode: "ZA",
+        countryName: "Sudáfrica",
+        localCurrency: "ZAR",
+        currencySymbol: "R",
+        localPrice: 26.50,
+        usdPrice: 1.44,
+        mxnPrice: 25.20,
+        minWageHourlyLocal: 27.58,
+        hoursToEarn: 0.96,
+        contextNote: "Operadores locales de alimentos compiten de tú a tú reduciendo la ganancia neta para competir en el retail."
+      },
+      {
+        countryCode: "JP",
+        countryName: "Japón",
+        localCurrency: "JPY",
+        currencySymbol: "¥",
+        localPrice: 210.00,
+        usdPrice: 1.34,
+        mxnPrice: 23.45,
+        minWageHourlyLocal: 1050.00,
+        hoursToEarn: 0.20,
+        contextNote: "Fenómeno de 'reduflación': se mantienen los precios estables disminuyendo el tamaño neto de la bolsa (60g)."
+      },
+      {
+        countryCode: "IN",
+        countryName: "India",
+        localCurrency: "INR",
+        currencySymbol: "₹",
+        localPrice: 60.00,
+        usdPrice: 0.72,
+        mxnPrice: 12.60,
+        minWageHourlyLocal: 80.00,
+        hoursToEarn: 0.75,
+        contextNote: "Mercado hipersensible al precio con redes logísticas locales y porciones reducidas muy baratas."
+      }
+    ]
+  },
+  bigmac: {
+    itemName: "Hamburguesa Big Mac",
+    description: "La famosa hamburguesa Big Mac de McDonald's de forma individual (sin combo). Utilizada a nivel mundial como indicador histórico de Paridad de Poder Adquisitivo.",
+    globalAverageMxn: 85.40,
+    cheapestCountry: "India",
+    mostExpensiveCountry: "Suiza",
+    analysisInsights: "El histórico Índice Big Mac muestra que el precio de la comida rápida depende principalmente de los salarios del personal de servicio y renta comercial. En Suiza, el costo de vida eleva el menú a niveles récord, mientras que en India la sustitución del vacuno por pollo disminuye la cadena de costos agrícolas primarios.",
+    countries: [
+      {
+        countryCode: "CH",
+        countryName: "Suiza",
+        localCurrency: "CHF",
+        currencySymbol: "CHF",
+        localPrice: 7.10,
+        usdPrice: 7.82,
+        mxnPrice: 136.85,
+        minWageHourlyLocal: 23.00,
+        hoursToEarn: 0.31,
+        contextNote: "Costos de nómina excepcionalmente altos del personal helvético y estrictas cuotas de mercado de carne vacuna nacional."
+      },
+      {
+        countryCode: "US",
+        countryName: "Estados Unidos",
+        localCurrency: "USD",
+        currencySymbol: "$",
+        localPrice: 5.69,
+        usdPrice: 5.69,
+        mxnPrice: 99.57,
+        minWageHourlyLocal: 7.25,
+        hoursToEarn: 0.78,
+         contextNote: "Aunque los salarios mínimos estatales varían, a nivel federal requiere casi 50 minutos de trabajo del salario mínimo base regular."
+      },
+      {
+        countryCode: "AU",
+        countryName: "Australia",
+        localCurrency: "AUD",
+        currencySymbol: "A$",
+        localPrice: 7.80,
+        usdPrice: 5.15,
+        mxnPrice: 90.12,
+        minWageHourlyLocal: 24.10,
+        hoursToEarn: 0.32,
+        contextNote: "Los salarios altos se mitigan ligeramente debido a un sector agropecuario de carne de res sumamente eficiente."
+      },
+      {
+        countryCode: "GB",
+        countryName: "Reino Unido",
+        localCurrency: "GBP",
+        currencySymbol: "£",
+        localPrice: 4.00,
+        usdPrice: 5.08,
+        mxnPrice: 88.90,
+        minWageHourlyLocal: 11.44,
+        hoursToEarn: 0.35,
+        contextNote: "Un impuesto de valor agregado (VAT) regulado mantiene la comida rápida en rangos competitivos europeos."
+      },
+      {
+        countryCode: "DE",
+        countryName: "Alemania",
+        localCurrency: "EUR",
+        currencySymbol: "€",
+        localPrice: 4.59,
+        usdPrice: 4.99,
+        mxnPrice: 87.32,
+        minWageHourlyLocal: 12.41,
+        hoursToEarn: 0.37,
+        contextNote: "Cadenas de suministro integradas en Europa y condiciones laborales estándar de la industria alemana."
+      },
+      {
+        countryCode: "MX",
+        countryName: "México",
+        localCurrency: "MXN",
+        currencySymbol: "$",
+        localPrice: 85.00,
+        usdPrice: 5.00,
+        mxnPrice: 85.00,
+        minWageHourlyLocal: 31.12,
+        hoursToEarn: 2.73,
+        contextNote: "En México, la comida rápida internacional representa un nicho moderadamente premium en comparación con la comida mexicana local de calle."
+      },
+      {
+        countryCode: "ZA",
+        countryName: "Sudáfrica",
+        localCurrency: "ZAR",
+        currencySymbol: "R",
+        localPrice: 52.00,
+        usdPrice: 2.83,
+        mxnPrice: 49.52,
+        minWageHourlyLocal: 27.58,
+        hoursToEarn: 1.89,
+        contextNote: "Abundancia de granjas ganaderas y costos competitivos de mano de obra reducen notablemente el precio internacional."
+      },
+      {
+        countryCode: "BR",
+        countryName: "Brasil",
+        localCurrency: "BRL",
+        currencySymbol: "R$",
+        localPrice: 24.90,
+        usdPrice: 4.80,
+        mxnPrice: 84.00,
+        minWageHourlyLocal: 8.52,
+        hoursToEarn: 2.92,
+        contextNote: "Bajo el nombre 'Big Mac', contiene altos impuestos comerciales que encarecen comer fuera en urbes como São Paulo o Río."
+      },
+      {
+        countryCode: "CN",
+        countryName: "China",
+        localCurrency: "CNY",
+        currencySymbol: "¥",
+        localPrice: 25.00,
+        usdPrice: 3.45,
+        mxnPrice: 60.37,
+        minWageHourlyLocal: 24.00,
+        hoursToEarn: 1.04,
+        contextNote: "Alta densidad de mercado y subsidios de producción industrial en grandes ciudades aseguran un precio ágil."
+      },
+      {
+        countryCode: "JP",
+        countryName: "Japón",
+        localCurrency: "JPY",
+        currencySymbol: "¥",
+        localPrice: 480.00,
+        usdPrice: 3.06,
+        mxnPrice: 53.55,
+        minWageHourlyLocal: 1050.00,
+        hoursToEarn: 0.46,
+        contextNote: "La debilidad prolongada del Yen japonés (JPY) ha provocado precios muy bajos en dólares y pesos para visitantes extranjeros."
+      },
+      {
+        countryCode: "IN",
+        countryName: "India",
+        localCurrency: "INR",
+        currencySymbol: "₹",
+        localPrice: 210.00,
+        usdPrice: 2.52,
+        mxnPrice: 44.10,
+        minWageHourlyLocal: 80.00,
+        hoursToEarn: 2.63,
+        contextNote: "Bajo la versión 'Maharaja Mac' (hecha de pollo o vegetariana). No se sirve res por respeto religioso."
+      }
+    ]
+  },
+  coffee: {
+    itemName: "Taza de Capuchino Estándar",
+    description: "Taza regular de capuchino preparado en una cafetería de especialidad con granos de café de alta calidad y leche vaporizada.",
+    globalAverageMxn: 66.32,
+    cheapestCountry: "Brasil",
+    mostExpensiveCountry: "Suiza",
+    analysisInsights: "El café gourmet se rige por las rentas de locales comerciales e insumos diarios. En países productores como Brasil o México, los precios de café premium son bajos debido a la inmensa producción interna que reduce transporte y costos de acopio.",
+    countries: [
+      {
+        countryCode: "CH",
+        countryName: "Suiza",
+        localCurrency: "CHF",
+        currencySymbol: "CHF",
+        localPrice: 5.40,
+        usdPrice: 5.95,
+        mxnPrice: 104.12,
+        minWageHourlyLocal: 23.00,
+        hoursToEarn: 0.23,
+        contextNote: "Altos aranceles a productos lácteos importados e increíble costo de alquiler comercial en zonas peatonales."
+      },
+      {
+        countryCode: "US",
+        countryName: "Estados Unidos",
+        localCurrency: "USD",
+        currencySymbol: "$",
+        localPrice: 4.95,
+        usdPrice: 4.95,
+        mxnPrice: 86.62,
+        minWageHourlyLocal: 7.25,
+        hoursToEarn: 0.68,
+        contextNote: "Influenciado por márgenes lácteos altos, consumo veloz de barras de especialidad y propinas esperadas de baristas."
+      },
+      {
+        countryCode: "AU",
+        countryName: "Australia",
+        localCurrency: "AUD",
+        currencySymbol: "A$",
+        localPrice: 5.20,
+        usdPrice: 3.43,
+        mxnPrice: 60.02,
+        minWageHourlyLocal: 24.10,
+        hoursToEarn: 0.22,
+        contextNote: "Cultura altamente sofisticada que rechaza el café soluble instantáneo, creando un volumen masivo de espresso a bajo precio."
+      },
+      {
+        countryCode: "GB",
+        countryName: "Reino Unido",
+        localCurrency: "GBP",
+        currencySymbol: "£",
+        localPrice: 3.60,
+        usdPrice: 4.57,
+        mxnPrice: 79.97,
+        minWageHourlyLocal: 11.44,
+        hoursToEarn: 0.31,
+        contextNote: "Gran concentración de cadenas en avenidas principales de Londres estabiliza la competencia de precios."
+      },
+      {
+        countryCode: "DE",
+        countryName: "Alemania",
+        localCurrency: "EUR",
+        currencySymbol: "€",
+        localPrice: 3.80,
+        usdPrice: 4.13,
+        mxnPrice: 72.27,
+        minWageHourlyLocal: 12.41,
+        hoursToEarn: 0.31,
+        contextNote: "Crecimiento de tostadurías artesanales berlinesas y transporte fluido de granos de puertos del norte de Europa."
+      },
+      {
+        countryCode: "CN",
+        countryName: "China",
+        localCurrency: "CNY",
+        currencySymbol: "¥",
+        localPrice: 28.00,
+        usdPrice: 3.86,
+        mxnPrice: 67.55,
+        minWageHourlyLocal: 24.00,
+        hoursToEarn: 1.17,
+        contextNote: "La guerra comercial de entregas a domicilio (Luckin vs Cottie) abarata el café, pero sentarse en tiendas físicas sigue siendo caro."
+      },
+      {
+        countryCode: "MX",
+        countryName: "México",
+        localCurrency: "MXN",
+        currencySymbol: "$",
+        localPrice: 55.00,
+        usdPrice: 3.24,
+        mxnPrice: 55.00,
+        minWageHourlyLocal: 31.12,
+        hoursToEarn: 1.77,
+        contextNote: "Excelente producción de grano en Chiapas, Oaxaca y Veracruz que permite acceder a tazas de alta calidad a precios accesibles."
+      },
+      {
+        countryCode: "JP",
+        countryName: "Japón",
+        localCurrency: "JPY",
+        currencySymbol: "¥",
+        localPrice: 490.00,
+        usdPrice: 3.12,
+        mxnPrice: 54.60,
+        minWageHourlyLocal: 1050.00,
+        hoursToEarn: 0.47,
+        contextNote: "El café de lata de máquinas expendedoras es baratísimo, pero el café de grano servido en cafeterías es un lujo social."
+      },
+      {
+        countryCode: "ZA",
+        countryName: "Sudáfrica",
+        localCurrency: "ZAR",
+        currencySymbol: "R",
+        localPrice: 36.00,
+        usdPrice: 1.96,
+        mxnPrice: 34.30,
+        minWageHourlyLocal: 27.58,
+        hoursToEarn: 1.31,
+        contextNote: "Los sudafricanos disfrutan de tostadurías locales sumamente desarrolladas y leche local de costo controlado."
+      },
+      {
+        countryCode: "IN",
+        countryName: "India",
+        localCurrency: "INR",
+        currencySymbol: "₹",
+        localPrice: 150.00,
+        usdPrice: 1.80,
+        mxnPrice: 31.50,
+        minWageHourlyLocal: 80.00,
+        hoursToEarn: 1.88,
+        contextNote: "El café tradicional filter es barato en el sur, pero las cafeterías modernas occidentales operan de manera premium."
+      },
+      {
+        countryCode: "BR",
+        countryName: "Brasil",
+        localCurrency: "BRL",
+        currencySymbol: "R$",
+        localPrice: 9.00,
+        usdPrice: 1.74,
+        mxnPrice: 30.45,
+        minWageHourlyLocal: 8.52,
+        hoursToEarn: 1.06,
+        contextNote: "El mayor productor y exportador mundial de café verde, lo que reduce drásticamente el costo de las materias primas."
+      }
+    ]
+  }
+};
